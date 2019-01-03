@@ -1,4 +1,4 @@
-### Terraform doesn't always add or remove entries in the routing table because of a race condition. 
+### Terraform doesn't always add or remove entries in the routing table because of a race condition. See #5 
 Look in `~/proxycannon-ng/nodes/aws/.routecmd`. It should match the same IP entries that terraform just launched (or deleted).
 
 You can check the current routing table on your control-server with `ip route show table loadb`
